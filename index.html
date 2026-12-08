@@ -303,7 +303,7 @@
               </header>
               <p class="timeline__meta"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Institute of Computing · New Visayas, Panabo City</p>
               <ul class="timeline__points" role="list">
-                <li>Capstone: <strong>ARMS</strong>, an AI-enabled academic records system built with partner school NPTCI</li>
+                <li>Capstone: <strong>ARMS</strong>, an AI-enabled academic records system with predictive analytics, built with partner school NPTCI</li>
                 <li>Completed Cisco Networking Academy's <strong>CCNA: Switching, Routing, and Wireless Essentials</strong></li>
                 <li>Took part in the Advanced Seminar Series on <strong>AI for Innovation of Capstone Projects</strong></li>
               </ul>
@@ -478,15 +478,15 @@
                   <span class="browser__dots"><i></i><i></i><i></i></span>
                   <span class="browser__url">arms-edu.vercel.app</span>
                 </div>
-                <img class="browser__shot" src="assets/img/projects/arms-1280.webp"
-                     srcset="assets/img/projects/arms-800.webp 800w, assets/img/projects/arms-1280.webp 1280w"
+                <img class="browser__shot" src="assets/img/projects/arms-edu-1280.webp"
+                     srcset="assets/img/projects/arms-edu-800.webp 800w, assets/img/projects/arms-edu-1280.webp 1280w"
                      sizes="(min-width: 64em) 620px, 90vw" width="1280" height="655" loading="lazy" decoding="async"
                      alt="ARMS home page with the headline Enter it once. Every school form follows., above a photo of the NPTCI school building">
               </div>
             </div>
             <dl class="project__stats">
-              <div><dt>Role-based portals</dt><dd>4</dd></div>
-              <div><dt>Grade levels, 7 to 12</dt><dd>6</dd></div>
+              <div><dt>Role-based portals</dt><dd>3</dd></div>
+              <div><dt>DepEd school forms, SF1 to SF9</dt><dd>9</dd></div>
               <div><dt>DepEd grading orders</dt><dd>2</dd></div>
             </dl>
           </div>
@@ -495,19 +495,20 @@
             <p class="project__kicker"><span class="tag tag--accent">Featured</span>Capstone project · 2026</p>
             <h3 class="project__title">ARMS</h3>
             <p class="project__subtitle">Academic Records Management System</p>
-            <p class="project__desc">An AI-enabled academic records system for Northern Paramedical &amp; Technological College of Panabo (NPTCI). Teachers upload class records, ARMS checks every grade against DepEd rules, the registrar validates them, and school heads see clear dashboards and forecasts.</p>
+            <p class="project__desc">An AI-enabled academic records system for private secondary schools, built with Northern Paramedical &amp; Technological College of Panabo (NPTCI). Each learner is entered once from the SF1, ARMS recomputes every grade from the teachers' e-class records, the registrar validates and locks each grading period, and DepEd's forms SF1 to SF9 come out of the same records.</p>
             <ul class="project__highlights" role="list">
-              <li>Four role-based portals: Administrator, School Head, Registrar and Teacher</li>
+              <li>Three role-based portals: School Head, Registrar and Teacher</li>
               <li>An XGBoost grade forecaster that predicts the next grading periods with a 90% likely range</li>
-              <li>Poro AI, a local language model run through Ollama, rewrites each class brief in plain words</li>
+              <li>Poro AI, a local Qwen 2.5 model run through Ollama, writes classroom advice that is checked before it is shown</li>
+              <li>A tamper-evident audit trail, with every entry chained to the last by SHA-256</li>
             </ul>
             <p class="project__role"><span>My role</span>Lead Full-Stack Developer</p>
             <ul class="tech-list" role="list" aria-label="Technologies used">
-              <li>Python</li><li>Django</li><li>PostgreSQL</li><li>Supabase</li><li>XGBoost</li><li>scikit-learn</li><li>Chart.js</li><li>JavaScript</li><li>Ollama</li>
+              <li>Python</li><li>Django</li><li>PostgreSQL</li><li>Supabase</li><li>XGBoost</li><li>scikit-learn</li><li>Chart.js</li><li>JavaScript</li><li>Ollama</li><li>Vercel</li>
             </ul>
             <div class="project__links">
               <a class="btn btn--light" href="https://arms-edu.vercel.app/" target="_blank" rel="noopener noreferrer">Live site<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
-              <a class="btn btn--outline-light" href="https://github.com/Yoko-Haren/arms" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Source code<span class="visually-hidden"> (opens in a new tab)</span></a>
+              <a class="btn btn--outline-light" href="https://github.com/Yoko-Haren/arms-edu" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>Source code<span class="visually-hidden"> (opens in a new tab)</span></a>
             </div>
           </div>
         </article>
@@ -622,7 +623,7 @@
                 </div>
               </div>
               <ul class="exp__points" role="list">
-                <li>Lead the development of a Django and PostgreSQL system with four role-based portals for our partner school.</li>
+                <li>Lead the development of a Django and PostgreSQL system with three role-based portals for our partner school.</li>
                 <li>Built the XGBoost grade forecaster and the dashboards school heads use to act before a quarter ends.</li>
                 <li>Implemented DepEd grading rules, honors tracking, and secure sign-in with Google and emailed reset codes.</li>
               </ul>
